@@ -1,0 +1,23 @@
+
+Star Schema Design for Skills Data:
+
+Fact Table: Skills_Fact
+- Fact Keys: jobrole_id, sector_id, skill_id, track_id
+- Measures: proficiency_level
+
+Dimension Table: Jobrole_Dim
+- jobrole_id (PK)
+- jobrole_name
+
+Dimension Table: Sector_Dim
+- sector_id (PK)
+- sector_name
+
+Dimension Table: Skill_Dim
+- skill_id (PK)
+- skill_name
+- type
+
+Dimension Table: Track_Dim
+- track_id (PK)
+- track_name

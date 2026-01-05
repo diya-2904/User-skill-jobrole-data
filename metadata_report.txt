@@ -1,0 +1,11 @@
+
+Metadata Report:
+
+Total Records: 79421
+Unique Sectors: 44
+Unique Tracks: 297
+Unique Jobroles: 2842
+Missing Proficiency Level: 2 (0.00%)
+Missing Skill Code: 96 (0.12%)
+
+After Cleaning: 79325 records

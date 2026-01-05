@@ -1,0 +1,7 @@
+Skill Scarcity Report:
+sector
+Food Services             3.167104
+Public Transport          3.177656
+Manufacturing             3.197431
+Environmental Services    3.218147
+Aerospace                 3.222433
